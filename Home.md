@@ -1,4 +1,4 @@
-![IMG_0348](https://github.com/user-attachments/assets/1c380264-2c7a-493e-a69b-58ecb1a85dc1)
+![IMG_0349](https://github.com/user-attachments/assets/dd73e06d-d4e3-4895-9a6b-2d44c7b0d6ce)
 ![IMG_0345](https://github.com/user-attachments/assets/cae96cb2-4cdb-4aa3-989d-c0b3d13ebf2c)
 ![IMG_0341](https://github.com/user-attachments/assets/9f99058d-f6ae-443e-9ebd-1136a27719d5)
 ![IMG_0135](https://github.com/akira-toriyama/Adv360-Pro-ZMK/assets/92862731/5eafae70-a5ed-4fd7-b524-74ccd550f3a2)
